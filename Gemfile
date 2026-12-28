@@ -8,7 +8,7 @@ gemspec
 
 group :quality do
   gem "caliber", "~> 0.99"
-  gem "git-lint", "~> 11.0"
+  # gem "git-lint", "~> 11.0"
   gem "reek", "~> 6.6", require: false
   gem "simplecov", "~> 1.4", require: false
 end
@@ -18,7 +18,7 @@ group :development do
 end
 
 group :test do
-  gem "containable", "~> 2.0"
+  gem "containable", "~> 3.0"
   gem "rspec", "~> 3.13"
 end
 

@@ -24,7 +24,7 @@ Gem::Specification.new do |spec|
 
   spec.required_ruby_version = ">= 4.1"
 
-  spec.add_dependency "marameters", "~> 5.0"
+  spec.add_dependency "marameters", "~> 6.0"
 
   spec.extra_rdoc_files = Dir["README*", "LICENSE*"]
   spec.files = Dir["*.gemspec", "lib/**/*"]
